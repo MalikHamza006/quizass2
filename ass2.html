@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacy Admin Dashboard</title>
+<style>
+  /* Reset margin and padding */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Container: flex layout */
+  body {
+    display: flex;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Sidebar: narrow and adaptive */
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 20%; /* takes 20% of width, grows/shrinks naturally */
+    background-color: #f2f2f2;
+    padding: 20px;
+  }
+
+  /* Sidebar links: default grey */
+  .sidebar a {
+    text-decoration: none;
+    color: grey;
+    padding: 10px 0;
+    display: block;
+    transition: color 0.3s;
+  }
+
+  /* Active link: blue, overrides grey by class specificity */
+  .sidebar a.active {
+    color: blue;
+  }
+
+  /* Main content: flexible area */
+  .main-content {
+    flex: 1; /* takes remaining width */
+    padding: 20px;
+  }
+
+  /* Optional: hover effect for links */
+  .sidebar a:hover {
+    color: darkblue;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="#" class="active">Dashboard</a>
+    <a href="#">Orders</a>
+    <a href="#">Inventory</a>
+    <a href="#">Suppliers</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <h1>Welcome to Pharmacy Admin Dashboard</h1>
+    <p>Use the sidebar to navigate between sections.</p>
+    <p>The layout is fully responsive using Flexbox and adapts naturally to screen width.</p>
+  </div>
+
+</body>
+</html>
